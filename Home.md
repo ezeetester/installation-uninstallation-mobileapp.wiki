@@ -9,3 +9,6 @@ This script an be used for installation and uninstallation testing of a native a
 ### **What environment does the current script work?**
 This should work on Android Kit Kat and above.  You also need to have Android SDK, adb etc installed and configured.
 
+### **How do I get the package name?**
+
+
