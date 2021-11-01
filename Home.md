@@ -10,5 +10,13 @@ This script an be used for installation and uninstallation testing of a native a
 This should work on Android Kit Kat and above.  You also need to have Android SDK, adb etc installed and configured.
 
 ### **How do I get the package name?**
+Type the following in the terminal when you launch the app `adb logcat | grep "LAUNCHER"`
+
+The longer route is 
+`adb logcat > logs_of_test_app.txt`
+`cat logs_of_test_app.txt | grep "LAUNCHER"`
+
+
+The longer route could help you retain logs, just in case you were looking for something else too
 
 
