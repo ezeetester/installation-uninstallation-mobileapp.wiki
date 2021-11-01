@@ -18,7 +18,7 @@ after this
 `cat logs_of_test_app.txt | grep "LAUNCHER"`
 
 Look for cmp = com.xyz.yyy.zzz/.launch_activity
-the com.xyz.yyy.zzz is your application's package name
-The longer route could help you retain logs, just in case you were looking for something else too
+the com.xyz.yyy.zzz is your application's package name.  
+The longer route could help you retain logs, just in case you were looking for something else too.
 
 
